@@ -8,6 +8,7 @@ i5-1240P 2400MT/s + no GPU -> 4,5 Token/s
 
 i5-1240P 2400MT/s + rx5600xt 6GB -> 12 Token/s
 
+i5-1240P 2400MT/s + rx470 8GB -> 15 Token/s
 
 
 
