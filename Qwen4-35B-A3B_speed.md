@@ -10,6 +10,8 @@ i5-1240P 2400MT/s + rx5600xt 6GB -> 12 Token/s
 
 i5-1240P 2400MT/s + rx470 8GB -> 15 Token/s
 
-
-
+```
+echo high | sudo tee /sys/class/drm/card2/device/power_dpm_force_performance_level
+```
+i5-1240P 2400MT/s + rx470 8GB -> 17 Token/s
 
